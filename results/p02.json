@@ -1,0 +1,37 @@
+{
+  "evenings": 100,
+  "groups": 40,
+  "compare": [
+    {
+      "Method": "Random seats",
+      "Seats filled (%)": 98.1,
+      "Groups split (%)": 99.3,
+      "Clashes with a taken seat": 373.9,
+      "Groups turned away": 2.1,
+      "Money (LKR)": 107154.0,
+      "Double bookings": 0.0
+    },
+    {
+      "Method": "Best free seats",
+      "Seats filled (%)": 98.1,
+      "Groups split (%)": 95.7,
+      "Clashes with a taken seat": 0.0,
+      "Groups turned away": 2.1,
+      "Money (LKR)": 107733.0,
+      "Double bookings": 0.0
+    },
+    {
+      "Method": "Groups together",
+      "Seats filled (%)": 98.1,
+      "Groups split (%)": 6.0,
+      "Clashes with a taken seat": 0.0,
+      "Groups turned away": 2.1,
+      "Money (LKR)": 107506.0,
+      "Double bookings": 0.0
+    }
+  ],
+  "lab_rule": {
+    "runs": 5000,
+    "runs with a seat sold twice (%)": 59.5
+  }
+}
