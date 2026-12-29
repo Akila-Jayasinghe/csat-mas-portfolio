@@ -1,0 +1,7 @@
+"BehaviorSpace results (NetLogo 3D 7.0.4)","Stats version 2.0"
+"tcell-lymphnode-part4.nlogox3d"
+"movement-modes"
+"10/14/2026 04:02:44:627 +0530"
+"min-pxcor","max-pxcor","min-pycor","max-pycor"
+"-16","16","-16","16"
+"movement-mode","show-tracks?","max-time","[step]","(mean) nDCmeet","(std) nDCmeet","(mean) count tcells with [met-DC?]","(std) count tcells with [met-DC?]","(mean) count tcells with [nmetA > 0 and nmetB > 0]","(std) count tcells with [nmetA > 0 and nmetB > 0]"

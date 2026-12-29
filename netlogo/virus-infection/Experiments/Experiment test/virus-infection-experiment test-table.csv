@@ -1,0 +1,8 @@
+"BehaviorSpace results (NetLogo 7.0.4)","Table version 2.0"
+"virus-infection-experiment.nlogox"
+"test"
+"10/14/2026 05:27:56:027 +0530"
+"min-pxcor","max-pxcor","min-pycor","max-pycor"
+"-80","80","-56","56"
+"[run number]","PFU","T-cells","circular-plaques?","[step]","outcome","ticks","pct-healthy","pct-infected","peak-infected"
+"1","100","0","true","1295","all-died","129.49999999999693","0","0","35.772000219864786"

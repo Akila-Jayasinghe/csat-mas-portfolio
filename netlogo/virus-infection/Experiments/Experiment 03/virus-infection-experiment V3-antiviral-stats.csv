@@ -1,0 +1,7 @@
+"BehaviorSpace results (NetLogo 7.0.4)","Stats version 2.0"
+"virus-infection-experiment.nlogox"
+"V3-antiviral"
+"10/14/2026 05:40:38:051 +0530"
+"min-pxcor","max-pxcor","min-pycor","max-pycor"
+"-80","80","-56","56"
+"PFU","T-cells","antiviral?","antiviral-start","antiviral-factor","max-time","circular-plaques?","[step]","(mean) ticks","(std) ticks","(mean) pct-healthy","(std) pct-healthy","(mean) pct-infected","(std) pct-infected","(mean) peak-infected","(std) peak-infected"
