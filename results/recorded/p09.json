@@ -1,0 +1,32 @@
+{
+  "1. Lab patient": {
+    "text": "Patient is experiencing fever and shortness of breath. The patient's breathing rate is elevated at 24 breaths per minute, oxygen saturation is 93%, and temperature is 38.5 degrees Celsius. The patient's pulse is 110 beats per minute, indicating a moderate level of distress.",
+    "seconds": 9.8,
+    "model": "llama3.2"
+  },
+  "2. Healthy adult": {
+    "text": "The patient is currently stable with vital signs within normal ranges. The breathing rate is normal, oxygen saturation is normal, air or oxygen is normal, systolic blood pressure is normal, pulse is normal, and temperature is normal. The NEWS2 score is 0, indicating no acute distress, and the level of care is low. The next step is for the nurse to monitor the patient's vital signs every 12 hours to ensure continued stability.",
+    "seconds": 1.5,
+    "model": "llama3.2"
+  },
+  "3. Very ill": {
+    "text": "Confused and breathless patient in critical condition. The patient is experiencing high vital signs, including a rapid pulse, low oxygen saturation, and low systolic blood pressure. The patient requires immediate attention from a critical care team to assess and stabilize their condition.",
+    "seconds": 1.0,
+    "model": "llama3.2"
+  },
+  "4. Slow pulse": {
+    "text": "Patient is experiencing dizziness, with vital signs as follows: breathing rate is normal, oxygen saturation is normal, air or oxygen is normal, systolic blood pressure is normal, pulse is elevated, consciousness is normal, temperature is normal. The patient's pulse is the only vital sign with a notable value, at 38. The NEWS2 total is 3, indicating a low-medium level of concern. The next step is for a clinician to review the patient urgently, checking vital signs at least every hour.",
+    "seconds": 1.8,
+    "model": "llama3.2"
+  },
+  "5. Mild fever": {
+    "text": "The patient is experiencing a sore throat, with a breathing rate of 18, oxygen saturation of 97, air or oxygen of air, systolic blood pressure of 128, pulse of 94, and temperature of 38.2. The patient is alert and conscious. The NEWS2 total is 2, indicating a low level of severity. The next step is for the nurse to assess if more care is needed, with vital signs to be checked every 4 to 6 hours. The pulse and temperature are the only two measures with 3 points.",
+    "seconds": 2.0,
+    "model": "llama3.2"
+  },
+  "6. Lung patient (scale 2)": {
+    "text": "The patient is experiencing more breathlessness than usual. The current vital signs are: breathing rate, oxygen saturation, systolic blood pressure, and pulse. The patient is alert and conscious, and the temperature is normal. The NEWS2 score is 4, indicating a low level of severity. The next step is for the nurse to assess if more care is needed and to check the vital signs every 4 to 6 hours.",
+    "seconds": 1.5,
+    "model": "llama3.2"
+  }
+}
