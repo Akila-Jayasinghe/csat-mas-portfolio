@@ -1,0 +1,33 @@
+{
+  "model": "gemma3:4b",
+  "reports": {
+    "Defence report (lab)": {
+      "found": 8,
+      "rejected": 0,
+      "accepted": 8,
+      "facts": 5,
+      "unused": 1,
+      "new_numbers": [],
+      "seconds": 33.6
+    },
+    "Flood in Sri Lanka": {
+      "found": 7,
+      "rejected": 0,
+      "accepted": 7,
+      "facts": 7,
+      "unused": 1,
+      "new_numbers": [],
+      "seconds": 29.4
+    }
+  },
+  "lab_new_numbers": [
+    "78",
+    "2",
+    "78",
+    "75",
+    "2",
+    "78",
+    "78",
+    "82"
+  ]
+}

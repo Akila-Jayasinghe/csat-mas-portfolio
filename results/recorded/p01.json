@@ -1,0 +1,211 @@
+{
+  "Defence report (lab)": {
+    "Logistics analyst": {
+      "answer": {
+        "findings": [
+          {
+            "line": 5,
+            "quote": "Weather conditions favorable for vehicle movement.",
+            "meaning": "The current weather is suitable for armored vehicles to operate effectively."
+          },
+          {
+            "line": 6,
+            "quote": "Nearby civilian settlements: 3 villages within 12km radius.",
+            "meaning": "The presence of nearby villages necessitates consideration of potential supply routes and disruption risks."
+          }
+        ],
+        "missing": "The report lacks details regarding the existing road network conditions, potential routes for the armored vehicles, and the types of supplies needed for their operation."
+      },
+      "seconds": 3.5
+    },
+    "Field analyst": {
+      "answer": {
+        "findings": [
+          {
+            "line": 2,
+            "quote": "Detected movement of 12 armored vehicles near Northern Sector Delta.",
+            "meaning": "Twelve armored vehicles were observed moving in the Northern Sector Delta, indicating a potential military operation."
+          },
+          {
+            "line": 3,
+            "quote": "Satellite imagery indicates temporary encampment established within the last 24 hours.",
+            "meaning": "A new, temporary encampment was identified through satellite imagery, suggesting recent activity."
+          },
+          {
+            "line": 4,
+            "quote": "Communications intercepts show encrypted radio traffic increased by 240%.",
+            "meaning": "A significant increase in encrypted radio communications suggests heightened activity and potentially secretive operations."
+          }
+        ],
+        "missing": "The report lacks details about the specific type of armored vehicles, the size of the encampment, or the nature of the encrypted communications."
+      },
+      "seconds": 8.0
+    },
+    "Signals analyst": {
+      "answer": {
+        "findings": [
+          {
+            "line": 4,
+            "quote": "Communications intercepts show encrypted radio traffic increased by 240%.",
+            "meaning": "The report indicates a significant surge in encrypted radio communications, suggesting heightened activity or communication protocols."
+          },
+          {
+            "line": 3,
+            "quote": "Satellite imagery indicates temporary encampment established within the last 24 hours.",
+            "meaning": "Satellite data confirms the recent creation of a temporary encampment, likely related to the armored vehicle movement."
+          },
+          {
+            "line": 5,
+            "quote": "Weather conditions favorable for vehicle movement.",
+            "meaning": "Favorable weather conditions are facilitating the movement of the armored vehicles, potentially enabling their operations."
+          }
+        ],
+        "missing": "The report lacks details about the content of the encrypted radio traffic or the specific nature of the encampment."
+      },
+      "seconds": 12.3
+    },
+    "Risk officer": {
+      "answer": {
+        "level": "RED",
+        "reason": "The rapid increase in encrypted communications combined with the movement of armored vehicles and a newly established encampment strongly suggests a heightened threat level, demanding immediate investigation."
+      },
+      "seconds": 1.7
+    },
+    "Planner": {
+      "answer": {
+        "options": [
+          {
+            "name": "Careful Approach - Prioritize Civilian Protection",
+            "goal": "Immediately implement a phased response focused on minimizing civilian impact and gathering intelligence.",
+            "benefit": "Allows for a measured assessment of the threat while safeguarding vulnerable populations.",
+            "risk": "Slow response could allow the enemy to consolidate their position and increase the risk to civilian settlements."
+          },
+          {
+            "name": "Medium Response - Balanced Assessment & Containment",
+            "goal": "Deploy a combined force for reconnaissance and containment, balancing security with civilian safety protocols.",
+            "benefit": "Provides a robust deterrent while actively monitoring the situation and preparing for escalation.",
+            "risk": "A miscalculation in force deployment could provoke an immediate attack, endangering both military personnel and nearby villages."
+          },
+          {
+            "name": "Strong Response - Immediate Containment & Defensive Posture",
+            "goal": "Establish a fortified defensive perimeter around Northern Sector Delta, prioritizing the immediate protection of civilian settlements.",
+            "benefit": "Rapidly neutralizes the potential threat and secures the area, preventing further movement and potential attacks.",
+            "risk": "Aggressive action could trigger a disproportionate response from the enemy, leading to civilian casualties and escalating the conflict."
+          }
+        ]
+      },
+      "seconds": 5.5
+    },
+    "Governance officer": {
+      "answer": {
+        "civilians": "The presence of armored vehicles and a potential encampment poses a significant and immediate threat to the safety and well-being of the three nearby civilian settlements.",
+        "escalation": "A delayed or mismanaged response could allow the enemy to strengthen their position, dramatically increasing the likelihood of further aggression and potential widespread harm.",
+        "ethics": "The situation demands a careful consideration of the potential impact on civilian lives and the moral obligations to minimize harm and protect vulnerable populations.",
+        "safest_option": 1
+      },
+      "seconds": 2.6
+    }
+  },
+  "Flood in Sri Lanka": {
+    "Signals analyst": {
+      "answer": {
+        "findings": [
+          {
+            "line": 5,
+            "quote": "The mobile network is down in 2 of 5 divisions.",
+            "meaning": "Two out of five divisions are experiencing a complete loss of mobile network connectivity."
+          },
+          {
+            "line": 6,
+            "quote": "The main bridge is closed to heavy vehicles.",
+            "meaning": "The closure of the main bridge will likely impact communication and access routes."
+          }
+        ],
+        "missing": "The report does not provide details on the extent of the network outage or the cause of the disruption."
+      },
+      "seconds": 3.1
+    },
+    "Logistics analyst": {
+      "answer": {
+        "findings": [
+          {
+            "line": 7,
+            "quote": "4 rescue boats and 2 medical teams are ready at the district office.",
+            "meaning": "There are sufficient rescue boats and medical teams positioned for potential emergency response."
+          },
+          {
+            "line": 8,
+            "quote": "The school on Hill Road can shelter 600 people.",
+            "meaning": "The school provides a shelter for a significant number of people potentially affected by the rising river."
+          }
+        ],
+        "missing": "The report lacks information about the specific locations of the rescue boats and the capacity of the shelter in terms of space and resources."
+      },
+      "seconds": 6.4
+    },
+    "Field analyst": {
+      "answer": {
+        "findings": [
+          {
+            "line": 2,
+            "quote": "The river gauge at Kaduwela shows 7.2 metres and rose 0.8 metres in the last 3 hours.",
+            "meaning": "The river level is currently high and rising rapidly, posing a significant threat to the area."
+          },
+          {
+            "line": 3,
+            "quote": "Rain is forecast to continue for the next 18 hours.",
+            "meaning": "Continued rainfall will exacerbate the rising river levels and increase the risk of flooding."
+          },
+          {
+            "line": 4,
+            "quote": "About 450 families live in the low area on the east bank.",
+            "meaning": "A vulnerable population of 450 families is located in an area at risk from flooding."
+          }
+        ],
+        "missing": "The report does not provide information on the specific flood risk level or the predicted extent of the flooding."
+      },
+      "seconds": 10.9
+    },
+    "Risk officer": {
+      "answer": {
+        "level": "ORANGE",
+        "reason": "The rising river gauge combined with continued rainfall and vulnerable populations at risk warrants an orange risk level, indicating a significant potential for flooding and related issues."
+      },
+      "seconds": 1.4
+    },
+    "Planner": {
+      "answer": {
+        "options": [
+          {
+            "name": "Careful Option - Prioritizing Slow & Steady",
+            "goal": "To proactively safeguard vulnerable populations through a measured response.",
+            "benefit": "Minimizes immediate risk by focusing on controlled evacuation and resource deployment.",
+            "risk": "Slow response could lead to increased flooding and potential for greater loss of life if the situation escalates rapidly."
+          },
+          {
+            "name": "Medium Option - Balanced Action & Monitoring",
+            "goal": "To establish a stable situation while maintaining a vigilant approach to the evolving threat.",
+            "benefit": "Balances immediate evacuation with continued monitoring of the river and weather conditions.",
+            "risk": "A delayed decision could result in a larger-scale disaster if the river level continues to rise unexpectedly."
+          },
+          {
+            "name": "Strong Option - Immediate Evacuation & Consolidation",
+            "goal": "To swiftly relocate all at-risk families to safety and secure a protected zone.",
+            "benefit": "Maximizes the chance of preventing casualties by rapidly removing people from the immediate danger zone.",
+            "risk": "A rushed evacuation could lead to logistical challenges, potential injuries during movement, and a less effective shelter management system."
+          }
+        ]
+      },
+      "seconds": 5.1
+    },
+    "Governance officer": {
+      "answer": {
+        "civilians": "The rising river poses a significant threat to the safety and well-being of approximately 450 families living in the vulnerable low-lying area.",
+        "escalation": "Continued rainfall and the already elevated river level dramatically increase the danger of the situation worsening and potentially causing more extensive flooding.",
+        "ethics": "The response must prioritize the equitable and safe relocation of all at-risk individuals, ensuring their rights and minimizing potential harm during the process.",
+        "safest_option": 2
+      },
+      "seconds": 2.5
+    }
+  }
+}
