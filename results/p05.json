@@ -1,0 +1,134 @@
+{
+  "Customer mood": {
+    "customers": 300,
+    "events": 30,
+    "accuracy": [
+      {
+        "Method": "One event (lab)",
+        "Correct (%)": 58.9
+      },
+      {
+        "Method": "Live belief",
+        "Correct (%)": 59.0
+      },
+      {
+        "Method": "Viterbi (looks back)",
+        "Correct (%)": 57.7
+      }
+    ],
+    "stay": [
+      {
+        "Stay (%)": 40,
+        "One event (lab)": 60.2,
+        "Live belief": 60.2,
+        "Viterbi (looks back)": 59.4
+      },
+      {
+        "Stay (%)": 50,
+        "One event (lab)": 59.8,
+        "Live belief": 59.8,
+        "Viterbi (looks back)": 57.0
+      },
+      {
+        "Stay (%)": 60,
+        "One event (lab)": 59.8,
+        "Live belief": 60.2,
+        "Viterbi (looks back)": 56.5
+      },
+      {
+        "Stay (%)": 70,
+        "One event (lab)": 59.8,
+        "Live belief": 60.4,
+        "Viterbi (looks back)": 58.6
+      },
+      {
+        "Stay (%)": 80,
+        "One event (lab)": 60.5,
+        "Live belief": 62.0,
+        "Viterbi (looks back)": 62.6
+      },
+      {
+        "Stay (%)": 90,
+        "One event (lab)": 59.9,
+        "Live belief": 67.6,
+        "Viterbi (looks back)": 70.8
+      },
+      {
+        "Stay (%)": 95,
+        "One event (lab)": 60.6,
+        "Live belief": 73.7,
+        "Viterbi (looks back)": 79.6
+      }
+    ],
+    "without_agent": 29.6,
+    "with_agent": 25.8,
+    "actions_per_run": 64.5,
+    "needed": 65.4
+  },
+  "Driver behaviour": {
+    "customers": 300,
+    "events": 30,
+    "accuracy": [
+      {
+        "Method": "One event (lab)",
+        "Correct (%)": 70.9
+      },
+      {
+        "Method": "Live belief",
+        "Correct (%)": 75.8
+      },
+      {
+        "Method": "Viterbi (looks back)",
+        "Correct (%)": 78.4
+      }
+    ],
+    "stay": [
+      {
+        "Stay (%)": 40,
+        "One event (lab)": 63.1,
+        "Live belief": 70.0,
+        "Viterbi (looks back)": 70.0
+      },
+      {
+        "Stay (%)": 50,
+        "One event (lab)": 62.8,
+        "Live belief": 69.9,
+        "Viterbi (looks back)": 69.5
+      },
+      {
+        "Stay (%)": 60,
+        "One event (lab)": 62.7,
+        "Live belief": 70.4,
+        "Viterbi (looks back)": 68.1
+      },
+      {
+        "Stay (%)": 70,
+        "One event (lab)": 63.2,
+        "Live belief": 70.6,
+        "Viterbi (looks back)": 71.8
+      },
+      {
+        "Stay (%)": 80,
+        "One event (lab)": 64.0,
+        "Live belief": 72.4,
+        "Viterbi (looks back)": 75.5
+      },
+      {
+        "Stay (%)": 90,
+        "One event (lab)": 65.5,
+        "Live belief": 77.6,
+        "Viterbi (looks back)": 84.9
+      },
+      {
+        "Stay (%)": 95,
+        "One event (lab)": 67.1,
+        "Live belief": 84.0,
+        "Viterbi (looks back)": 91.6
+      }
+    ],
+    "without_agent": 22.8,
+    "with_agent": 15.3,
+    "actions_per_run": 35.3,
+    "needed": 76.7
+  }
+}
