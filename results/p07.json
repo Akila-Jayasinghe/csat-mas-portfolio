@@ -1,0 +1,242 @@
+{
+  "runs": 30,
+  "days": 200,
+  "training_days": 40000,
+  "delivery_days": 2,
+  "products": {
+    "Rice packs": {
+      "rows": [
+        {
+          "Rule": "Order when empty (lab)",
+          "Settings": "",
+          "Profit per day": 1.96,
+          "Served at once (%)": 0.0,
+          "Order swing, shop": 1.0,
+          "Order swing, distributor": 3.87
+        },
+        {
+          "Rule": "Order up to a target",
+          "Settings": "target 6",
+          "Profit per day": 19.62,
+          "Served at once (%)": 90.04,
+          "Order swing, shop": 1.0,
+          "Order swing, distributor": 3.87
+        },
+        {
+          "Rule": "Reorder point",
+          "Settings": "low 4, high 8",
+          "Profit per day": 20.52,
+          "Served at once (%)": 93.05,
+          "Order swing, shop": 5.18,
+          "Order swing, distributor": 8.41
+        },
+        {
+          "Rule": "Q-learning agent",
+          "Settings": "",
+          "Profit per day": 18.4,
+          "Served at once (%)": 99.6,
+          "Order swing, shop": 10.39,
+          "Order swing, distributor": 14.66
+        }
+      ],
+      "learning": [
+        -46.66,
+        -44.22,
+        -37.98,
+        -26.8,
+        -15.06,
+        -14.93,
+        -11.04,
+        -4.36,
+        1.57,
+        6.28,
+        7.32,
+        10.82,
+        13.03,
+        14.38,
+        14.77,
+        14.98,
+        16.62,
+        16.74,
+        18.33,
+        17.59,
+        19.07,
+        18.28,
+        18.36,
+        18.22,
+        18.55,
+        18.62,
+        18.53,
+        18.41,
+        17.85,
+        18.74,
+        19.0,
+        18.73,
+        18.64,
+        18.35,
+        18.75,
+        18.49,
+        18.7,
+        17.97,
+        18.14,
+        18.62
+      ]
+    },
+    "Umbrellas": {
+      "rows": [
+        {
+          "Rule": "Order when empty (lab)",
+          "Settings": "",
+          "Profit per day": 5.53,
+          "Served at once (%)": 0.0,
+          "Order swing, shop": 1.0,
+          "Order swing, distributor": 2.09
+        },
+        {
+          "Rule": "Order up to a target",
+          "Settings": "target 8",
+          "Profit per day": 10.29,
+          "Served at once (%)": 80.57,
+          "Order swing, shop": 1.0,
+          "Order swing, distributor": 2.08
+        },
+        {
+          "Rule": "Reorder point",
+          "Settings": "low 2, high 8",
+          "Profit per day": 10.86,
+          "Served at once (%)": 68.0,
+          "Order swing, shop": 1.75,
+          "Order swing, distributor": 2.8
+        },
+        {
+          "Rule": "Q-learning agent",
+          "Settings": "",
+          "Profit per day": 9.72,
+          "Served at once (%)": 90.16,
+          "Order swing, shop": 1.02,
+          "Order swing, distributor": 2.07
+        }
+      ],
+      "learning": [
+        -90.17,
+        -100.85,
+        -78.16,
+        -89.65,
+        -54.47,
+        -65.74,
+        -68.73,
+        -60.07,
+        -84.36,
+        -28.57,
+        -32.12,
+        -30.31,
+        -22.08,
+        -9.78,
+        -3.98,
+        -7.67,
+        1.88,
+        4.48,
+        5.14,
+        8.16,
+        9.56,
+        8.17,
+        8.99,
+        10.26,
+        9.5,
+        10.68,
+        9.79,
+        11.79,
+        8.86,
+        9.8,
+        10.91,
+        10.88,
+        10.81,
+        10.2,
+        10.37,
+        13.12,
+        9.88,
+        10.01,
+        10.24,
+        10.13
+      ]
+    },
+    "Fresh milk": {
+      "rows": [
+        {
+          "Rule": "Order when empty (lab)",
+          "Settings": "",
+          "Profit per day": -10.99,
+          "Served at once (%)": 0.0,
+          "Order swing, shop": 1.0,
+          "Order swing, distributor": 5.02
+        },
+        {
+          "Rule": "Order up to a target",
+          "Settings": "target 9",
+          "Profit per day": 33.81,
+          "Served at once (%)": 98.41,
+          "Order swing, shop": 1.0,
+          "Order swing, distributor": 5.02
+        },
+        {
+          "Rule": "Reorder point",
+          "Settings": "low 6, high 8",
+          "Profit per day": 33.71,
+          "Served at once (%)": 90.76,
+          "Order swing, shop": 1.0,
+          "Order swing, distributor": 5.02
+        },
+        {
+          "Rule": "Q-learning agent",
+          "Settings": "",
+          "Profit per day": 33.8,
+          "Served at once (%)": 94.69,
+          "Order swing, shop": 1.98,
+          "Order swing, distributor": 9.31
+        }
+      ],
+      "learning": [
+        -32.51,
+        -33.8,
+        9.14,
+        13.56,
+        17.18,
+        18.16,
+        21.16,
+        23.28,
+        24.54,
+        26.47,
+        27.91,
+        28.57,
+        27.16,
+        28.55,
+        29.56,
+        30.16,
+        31.24,
+        31.73,
+        32.72,
+        31.97,
+        33.08,
+        32.91,
+        33.05,
+        33.62,
+        33.92,
+        34.06,
+        33.8,
+        33.74,
+        33.34,
+        33.42,
+        33.86,
+        33.65,
+        33.86,
+        33.86,
+        33.83,
+        33.69,
+        33.77,
+        33.7,
+        33.55,
+        33.85
+      ]
+    }
+  }
+}
