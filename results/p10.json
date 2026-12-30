@@ -1,0 +1,81 @@
+{
+  "rush": [
+    {
+      "Patients": 40,
+      "Slots for adults": 16,
+      "Booked": 16,
+      "Waiting list": 24,
+      "Double bookings": 0,
+      "Lost patients": 0
+    },
+    {
+      "Patients": 40,
+      "Slots for adults": 16,
+      "Booked": 16,
+      "Waiting list": 24,
+      "Double bookings": 0,
+      "Lost patients": 0
+    },
+    {
+      "Patients": 40,
+      "Slots for adults": 16,
+      "Booked": 16,
+      "Waiting list": 24,
+      "Double bookings": 0,
+      "Lost patients": 0
+    },
+    {
+      "Patients": 40,
+      "Slots for adults": 16,
+      "Booked": 16,
+      "Waiting list": 24,
+      "Double bookings": 0,
+      "Lost patients": 0
+    },
+    {
+      "Patients": 40,
+      "Slots for adults": 16,
+      "Booked": 16,
+      "Waiting list": 24,
+      "Double bookings": 0,
+      "Lost patients": 0
+    }
+  ],
+  "patients": [
+    {
+      "Patient": "Ravi Menon",
+      "Symptoms": "crushing chest pain and trouble breathing",
+      "Priority": "EMERGENCY",
+      "Department": "Emergency",
+      "Result": "Waits for the nurse"
+    },
+    {
+      "Patient": "Priya Sharma",
+      "Symptoms": "high fever and cough for three days",
+      "Priority": "HIGH",
+      "Department": "General Medicine",
+      "Result": "Booked"
+    },
+    {
+      "Patient": "Arav Kumar",
+      "Symptoms": "knee pain after falling in the playground",
+      "Priority": "ROUTINE",
+      "Department": "Pediatrics",
+      "Result": "Booked"
+    },
+    {
+      "Patient": "Meera Iyer",
+      "Symptoms": "general checkup",
+      "Priority": "ROUTINE",
+      "Department": "General Medicine",
+      "Result": "Booked"
+    },
+    {
+      "Patient": "Nadeesha Perera",
+      "Symptoms": "no chest pain, only a bad cough",
+      "Priority": "ROUTINE",
+      "Department": "General Medicine",
+      "Result": "Booked"
+    }
+  ]
+}
